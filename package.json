@@ -1,6 +1,6 @@
 {
   "name": "jsleri",
-  "version": "1.1.15",
+  "version": "1.1.16",
   "description": "A JavaScript Left-right parser",
   "main": "lib/jsleri.js",
   "type": "module",
@@ -27,28 +27,30 @@
   },
   "homepage": "https://github.com/cesbit/jsleri#readme",
   "dependencies": {
-    "@babel/runtime": "^7.28.6"
+    "@babel/runtime": "^8.1.5"
   },
   "devDependencies": {
     "@babel/cli": "^7.28.6",
-    "@babel/core": "^7.29.0",
+    "@babel/core": "^7.29.17",
     "@babel/eslint-parser": "^7.28.6",
     "@babel/plugin-transform-class-properties": "^7.28.6",
-    "@babel/plugin-transform-object-assign": "^7.27.1",
+    "@babel/plugin-transform-object-assign": "^7.29.7",
     "@babel/plugin-transform-runtime": "^7.28.5",
-    "@babel/preset-env": "^7.29.5",
+    "@babel/preset-env": "^7.28.6",
     "@babel/register": "^7.28.6",
-    "babel-eslint": "^10.1.0",
-    "babel-loader": "^10.0.0",
-    "eslint": "^9.39.2",
-    "mocha": "^11.7.5",
-    "terser": "^5.44.1",
-    "terser-webpack-plugin": "^5.3.16",
-    "webpack": "^5.104.1",
-    "webpack-cli": "^6.0.1"
+    "babel-loader": "^10.1.1",
+    "eslint": "^9.39.5",
+    "mocha": "^12.0.3",
+    "terser": "^5.51.4",
+    "terser-webpack-plugin": "^5.6.1",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.3"
   },
   "overrides": {
     "diff": "^9.0.0",
-    "serialize-javascript": "^7.0.5"
+    "serialize-javascript": "^7.0.5",
+    "cross-spawn": "^7.1.0",
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.1"
   }
 }
